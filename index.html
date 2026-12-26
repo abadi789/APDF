@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أدوات PDF</title>
+<meta name="description" content="دمج وفصل وتحرير وضغط ملفات PDF داخل جهازك دون رفعها لأي خادم.">
+<meta name="theme-color" content="#F1F1F2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أدوات PDF">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top"><div class="wrap bar">
+  <button class="icon-btn" id="back" type="button" aria-label="رجوع إلى كل الأدوات" hidden></button>
+  <div class="brand"><span class="mark" id="mark"></span><span class="t" id="ttl">أدوات PDF</span></div>
+  <button class="icon-btn" id="theme" type="button" aria-label="تغيير الثيم"></button>
+</div></div>
+<main class="wrap" id="view"></main>
+
+<div class="busy" id="busy" hidden role="status" aria-live="polite"><div class="busy-card"><div class="spin"></div><div id="busy-t">جاري العمل...</div><div class="meter"><i id="busy-b"></i></div></div></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sh-t"><div class="sheet-card" id="sheet-c"></div></div>
+<div class="toast" id="toast" hidden role="alert"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
